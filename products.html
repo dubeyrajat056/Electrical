@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Amol Electricals - Transformer Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Additional styles for product page */
+        .quick-view-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius-md);
+            font-size: var(--text-sm);
+            font-weight: var(--font-medium);
+            cursor: pointer;
+            transition: all var(--transition-base);
+            margin-top: 12px;
+            width: 100%;
+        }
+        
+        .quick-view-btn:hover {
+            background: var(--color-primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .quick-view-btn i {
+            font-size: 14px;
+        }
+        
+        .modal-variants {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-gray-200);
+        }
+        
+        .modal-variants h4 {
+            color: var(--color-gray-900);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .variants-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .variant-card {
+            background: var(--color-gray-50);
+            border-radius: var(--radius-lg);
+            padding: 1rem;
+            border: 1px solid var(--color-gray-200);
+            transition: all var(--transition-base);
+        }
+        
+        .variant-card:hover {
+            background: white;
+            border-color: var(--color-primary);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .variant-card h5 {
+            color: var(--color-gray-900);
+            font-size: var(--text-base);
+            margin-bottom: 8px;
+        }
+        
+        .variant-card p {
+            color: var(--color-gray-600);
+            font-size: var(--text-sm);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        
+        .variant-card .btn-outline {
+            width: 100%;
+            padding: 6px 12px;
+            font-size: var(--text-xs);
+        }
+        
+        @media (max-width: 768px) {
+            .variants-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .quick-view-btn {
+                padding: 6px 12px;
+                font-size: var(--text-xs);
+            }
+        }
+        
+        .no-specs {
+            text-align: center;
+            padding: 2rem;
+            color: var(--color-gray-500);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">AMOL</span>
+                        <span class="logo-sub">ELECTRICALS</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="products.html" class="nav-link active">Products</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="contact.html" class="btn btn-primary btn-small">Get Quote</a>
+                </div>
+                
+                <button class="menu-toggle" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Products Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <h1>Our Product Range</h1>
+            <p>Explore our comprehensive range of high-quality transformers engineered for optimal performance, reliability, and efficiency across diverse industrial applications.</p>
+        </div>
+    </section>
+
+    <!-- Product Filter -->
+    <section class="products-filter">
+        <div class="container">
+            <div class="filter-tabs" id="productFilter">
+                <button class="filter-tab active" data-category="current" aria-label="View Current Transformers">
+                    <i class="fas fa-exchange-alt"></i> Current Transformers
+                </button>
+                <button class="filter-tab" data-category="control" aria-label="View Control Transformers">
+                    <i class="fas fa-sliders-h"></i> Control Transformers
+                </button>
+                <button class="filter-tab" data-category="power" aria-label="View Power Transformers">
+                    <i class="fas fa-bolt"></i> Power Transformers
+                </button>
+                <button class="filter-tab" data-category="distribution" aria-label="View Distribution Transformers">
+                    <i class="fas fa-project-diagram"></i> Distribution Transformers
+                </button>
+                <button class="filter-tab" data-category="special" aria-label="View Special Purpose Transformers">
+                    <i class="fas fa-star"></i> Special Purpose
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Gallery -->
+    <section class="product-gallery">
+        <div class="container">
+            <!-- Current Transformers -->
+            <div class="category-section active" id="current-category">
+                <div class="category-header">
+                    <h2>Current Transformers</h2>
+                    <p>Precision measurement transformers for accurate current monitoring, protection, and metering applications across various industries.</p>
+                </div>
+
+                <!-- Main Product Display -->
+                <div class="main-product-display" id="current-main" data-product="current-main">
+                    <div class="main-product-image" role="button" tabindex="0" aria-label="View Current Transformers details">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Current Transformers Range" loading="lazy">
+                        <div class="product-overlay-badge">Featured Product</div>
+                    </div>
+                    <div class="main-product-content">
+                        <h3>Current Transformers Range</h3>
+                        <p>Our current transformers are designed for precise measurement and protection in electrical systems. With accuracy classes from 0.1 to 3.0, they ensure reliable performance in diverse applications including energy management, protection relays, and metering systems across industries such as power generation, transmission, and industrial automation.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Accuracy Class</h5>
+                                    <p>0.1, 0.2, 0.5, 1.0, 3.0</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Primary Current</h5>
+                                    <p>Up to 5000A</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Protection Class</h5>
+                                    <p>5P, 10P, PX, PR</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-temperature-high"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Insulation</h5>
+                                    <p>Class A to Class H</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button class="btn btn-primary" onclick="window.AmolElectricals.openProductModal('current-main')" aria-label="View detailed specifications for Current Transformers">
+                                <i class="fas fa-search"></i> View Detailed Specifications
+                            </button>
+                            <a href="contact.html" class="btn btn-secondary" style="margin-left: 10px;">
+                                <i class="fas fa-file-quote"></i> Request Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub Products -->
+                <div class="sub-products-section">
+                    <h4>Current Transformer Variants</h4>
+                    <div class="sub-products-grid">
+                        <!-- Nylon/ABS CT -->
+                        <div class="sub-product-card" data-product="nylon-abs-ct">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Nylon/ABS Current Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Nylon/ABS Current Transformer</h5>
+                                <p>Lightweight current transformers with moderate protection for general applications where insulation and durability are required. Ideal for indoor installations.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Lightweight</span>
+                                    <span class="product-tag">General Purpose</span>
+                                    <span class="product-tag">Cost-effective</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Resin Cast CT -->
+                        <div class="sub-product-card" data-product="resin-cast-ct">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Resin Cast Current Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Resin Cast Current Transformer</h5>
+                                <p>Rugged construction with epoxy resin encapsulation for enhanced mechanical strength and protection in harsh environments. Suitable for outdoor applications.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Weatherproof</span>
+                                    <span class="product-tag">High Strength</span>
+                                    <span class="product-tag">Outdoor Use</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Window Type CT -->
+                        <div class="sub-product-card" data-product="window-type-ct">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Window Type Current Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Window Type Current Transformer</h5>
+                                <p>Rectangular window CTs designed for busbar applications with easy installation and maintenance-free operation. Perfect for panel mounting.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Busbar Mount</span>
+                                    <span class="product-tag">Easy Installation</span>
+                                    <span class="product-tag">Maintenance-free</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Control Transformers -->
+            <div class="category-section" id="control-category">
+                <div class="category-header">
+                    <h2>Control Transformers</h2>
+                    <p>Reliable voltage transformation solutions for industrial control circuits, automation systems, and instrumentation panels.</p>
+                </div>
+
+                <!-- Main Product Display -->
+                <div class="main-product-display" id="control-main" data-product="control-main">
+                    <div class="main-product-image" role="button" tabindex="0" aria-label="View Control Transformers details">
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Control Transformers Range" loading="lazy">
+                        <div class="product-overlay-badge">Featured Product</div>
+                    </div>
+                    <div class="main-product-content">
+                        <h3>Control Transformers Range</h3>
+                        <p>Our control transformers provide stable, clean power for control circuits in industrial automation, motor controls, PLC systems, and instrumentation. Designed for reliable performance in demanding industrial environments with various input/output voltage combinations and high efficiency ratings.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-plug"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Input Voltage</h5>
+                                    <p>110V, 220V, 240V, 415V, 480V</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-battery-half"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Output Voltage</h5>
+                                    <p>24V, 110V, 120V, 240V</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-cogs"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Power Rating</h5>
+                                    <p>25VA to 5000VA</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Protection</h5>
+                                    <p>Class I & II Insulation</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button class="btn btn-primary" onclick="window.AmolElectricals.openProductModal('control-main')" aria-label="View detailed specifications for Control Transformers">
+                                <i class="fas fa-search"></i> View Detailed Specifications
+                            </button>
+                            <a href="contact.html" class="btn btn-secondary" style="margin-left: 10px;">
+                                <i class="fas fa-file-quote"></i> Request Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub Products -->
+                <div class="sub-products-section">
+                    <h4>Control Transformer Variants</h4>
+                    <div class="sub-products-grid">
+                        <!-- Single Phase -->
+                        <div class="sub-product-card" data-product="single-phase-ct">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Single Phase Control Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Single Phase Control Transformer</h5>
+                                <p>Designed for control circuits requiring single-phase input with stable output voltage for instrumentation and automation systems.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Single Phase</span>
+                                    <span class="product-tag">Compact</span>
+                                    <span class="product-tag">Panel Mount</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Three Phase -->
+                        <div class="sub-product-card" data-product="three-phase-ct">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Three Phase Control Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Three Phase Control Transformer</h5>
+                                <p>For industrial settings requiring three-phase control circuits for motors, PLCs, and heavy automation systems with high power requirements.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Three Phase</span>
+                                    <span class="product-tag">Industrial</span>
+                                    <span class="product-tag">High Power</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Custom Panel -->
+                        <div class="sub-product-card" data-product="custom-panel-ct">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom Panel Control Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Custom Panel Transformers</h5>
+                                <p>Tailored designs for specific industrial panel requirements with custom voltage ratios, mounting options, and special environmental protection.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Custom Design</span>
+                                    <span class="product-tag">Panel Integration</span>
+                                    <span class="product-tag">Made to Order</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Power Transformers -->
+            <div class="category-section" id="power-category">
+                <div class="category-header">
+                    <h2>Power Transformers</h2>
+                    <p>High-capacity transformers for power distribution and transmission networks with exceptional reliability and efficiency.</p>
+                </div>
+
+                <!-- Main Product Display -->
+                <div class="main-product-display" id="power-main" data-product="power-main">
+                    <div class="main-product-image" role="button" tabindex="0" aria-label="View Power Transformers details">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Power Transformers Range" loading="lazy">
+                        <div class="product-overlay-badge">Featured Product</div>
+                    </div>
+                    <div class="main-product-content">
+                        <h3>Power Transformers Range</h3>
+                        <p>Our power transformers are designed for high-capacity power distribution and transmission applications. Built with advanced cooling systems, superior insulation materials, and robust construction for long-term reliability in demanding environments.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Power Rating</h5>
+                                    <p>100kVA to 100MVA</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Voltage Class</h5>
+                                    <p>Up to 400kV</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-temperature-low"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Cooling Type</h5>
+                                    <p>ONAN, ONAF, OFAF</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <i class="fas fa-percentage"></i>
+                                </div>
+                                <div class="spec-content">
+                                    <h5>Efficiency</h5>
+                                    <p>> 99% at full load</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button class="btn btn-primary" onclick="window.AmolElectricals.openProductModal('power-main')" aria-label="View detailed specifications for Power Transformers">
+                                <i class="fas fa-search"></i> View Detailed Specifications
+                            </button>
+                            <a href="contact.html" class="btn btn-secondary" style="margin-left: 10px;">
+                                <i class="fas fa-file-quote"></i> Request Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub Products -->
+                <div class="sub-products-section">
+                    <h4>Power Transformer Variants</h4>
+                    <div class="sub-products-grid">
+                        <!-- Distribution Transformer -->
+                        <div class="sub-product-card" data-product="distribution-transformer">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Distribution Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Distribution Transformers</h5>
+                                <p>Medium voltage transformers for power distribution networks with excellent load handling capacity and energy efficiency.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">11kV/33kV</span>
+                                    <span class="product-tag">Distribution</span>
+                                    <span class="product-tag">High Efficiency</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Generator Transformer -->
+                        <div class="sub-product-card" data-product="generator-transformer">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Generator Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Generator Transformers</h5>
+                                <p>Step-up transformers for power generation plants connecting generators to transmission grids with high reliability.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Generator Step-up</span>
+                                    <span class="product-tag">Power Plant</span>
+                                    <span class="product-tag">High Capacity</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Furnace Transformer -->
+                        <div class="sub-product-card" data-product="furnace-transformer">
+                            <div class="sub-product-image">
+                                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Furnace Transformer" loading="lazy">
+                            </div>
+                            <div class="sub-product-content">
+                                <h5>Furnace Transformers</h5>
+                                <p>Special transformers for electric arc furnaces and industrial heating applications with high current capacity and rugged construction.</p>
+                                <div class="product-tags">
+                                    <span class="product-tag">Arc Furnace</span>
+                                    <span class="product-tag">High Current</span>
+                                    <span class="product-tag">Industrial Heating</span>
+                                </div>
+                                <div class="quick-view">
+                                    <button class="quick-view-btn">
+                                        <i class="fas fa-eye"></i> Quick View
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Modal -->
+    <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription" tabindex="-1">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close product details">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <h3 id="modalTitle">Product Title</h3>
+                <div class="modal-category" id="modalCategory">Category</div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Product Image">
+                </div>
+                <div class="modal-description" id="modalDescription">
+                    Product description will appear here...
+                </div>
+                <div class="modal-specs">
+                    <h4><i class="fas fa-list-alt"></i> Technical Specifications</h4>
+                    <div class="specs-grid" id="modalSpecs">
+                        <!-- Specifications will be populated by JavaScript -->
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-file-quote"></i> Request Quote
+                    </a>
+                    <button class="btn btn-secondary" onclick="window.AmolElectricals.closeProductModal()">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logo Slider Section -->
+    <section class="logo-slider-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by Industry Leaders</h2>
+                <p>Partnering with top companies across various sectors worldwide</p>
+            </div>
+            <div class="logo-slider-wrapper">
+                <div class="logo-slider">
+                    <!-- Duplicate slides for seamless infinite scroll -->
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/ABB_logo.svg" alt="ABB" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Siemens_logo.svg" alt="Siemens" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Schneider_Electric_logo.svg" alt="Schneider Electric" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/General_Electric_logo.svg" alt="General Electric" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Tata_Group_logo.svg" alt="Tata Group" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Reliance_Industries_Logo.svg" alt="Reliance Industries" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Adani_Group_Logo.svg" alt="Adani Group" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Larsen_%26_Toubro_logo.svg" alt="Larsen & Toubro" loading="lazy">
+                    </div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/ABB_logo.svg" alt="ABB" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Siemens_logo.svg" alt="Siemens" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Schneider_Electric_logo.svg" alt="Schneider Electric" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/General_Electric_logo.svg" alt="General Electric" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Tata_Group_logo.svg" alt="Tata Group" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Reliance_Industries_Logo.svg" alt="Reliance Industries" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Adani_Group_Logo.svg" alt="Adani Group" loading="lazy">
+                    </div>
+                    <div class="logo-slide">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Larsen_%26_Toubro_logo.svg" alt="Larsen & Toubro" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Custom Transformer Solutions?</h2>
+                <p>Contact our engineering team for custom transformer designs tailored to your specific requirements.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-light">
+                        <i class="fas fa-phone"></i> Contact Our Engineers
+                    </a>
+                    <a href="contact.html" class="btn btn-outline-light">
+                        <i class="fas fa-download"></i> Download Technical Catalog
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">AMOL</span>
+                            <span class="logo-sub">ELECTRICALS</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Powering industries with reliable, high-quality electrical solutions since 1965. Trusted by global standards across 30+ countries worldwide.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="products.html"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html#current"><i class="fas fa-chevron-right"></i> Current Transformers</a></li>
+                        <li><a href="products.html#control"><i class="fas fa-chevron-right"></i> Control Transformers</a></li>
+                        <li><a href="products.html#power"><i class="fas fa-chevron-right"></i> Power Transformers</a></li>
+                        <li><a href="products.html#distribution"><i class="fas fa-chevron-right"></i> Distribution Transformers</a></li>
+                        <li><a href="products.html#custom"><i class="fas fa-chevron-right"></i> Custom Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Information</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-item-content">
+                                <strong>Headquarters</strong>
+                                <p>Amol Electricals Pvt. Ltd.<br>Pune, Maharashtra, India<br>PIN: 411001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div class="contact-item-content">
+                                <strong>Phone</strong>
+                                <p>+91 20 1234 5678<br>+91 98 7654 3210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-item-content">
+                                <strong>Email</strong>
+                                <p>sales@amolelectricals.com<br>support@amolelectricals.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div class="contact-item-content">
+                                <strong>Business Hours</strong>
+                                <p>Mon-Fri: 9AM-6PM<br>Sat: 9AM-1PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Amol Electricals. All Rights Reserved. | Established 1965 | ISO 9001:2015 Certified</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Quality Policy</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Navigation Overlay (for mobile) -->
+    <div class="nav-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

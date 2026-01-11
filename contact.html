@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Amol Electricals - Get in Touch</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">AMOL</span>
+                        <span class="logo-sub">ELECTRICALS</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                    <a href="contact.html" class="btn btn-primary btn-small">Get Quote</a>
+                </div>
+                
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container"><br><br><br><br><br>
+            <h1>Get in Touch With Us</h1>
+            <p>Connect with our team of electrical experts for customized solutions, technical support, or to discuss your project requirements. We're here to power your success.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Contact Information -->
+                <!-- <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Headquarters</h4>
+                                <p>Amol Electricals Private Limited<br>
+                                Industrial Area, Phase II<br>
+                                Pune, Maharashtra 411001<br>
+                                India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Phone Numbers</h4>
+                                <p><strong>Sales:</strong> +91 20 1234 5678<br>
+                                <strong>Support:</strong> +91 20 9876 5432<br>
+                                <strong>Technical:</strong> +91 98 7654 3210<br>
+                                <strong>24/7 Emergency:</strong> +91 99 8888 7777</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Email Address</h4>
+                                <p><strong>Sales:</strong> sales@amolelectricals.com<br>
+                                <strong>Support:</strong> support@amolelectricals.com<br>
+                                <strong>Technical:</strong> technical@amolelectricals.com<br>
+                                <strong>General:</strong> info@amolelectricals.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Business Hours</h4>
+                                <p><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM<br>
+                                <strong>Saturday:</strong> 9:00 AM - 1:00 PM<br>
+                                <strong>Sunday:</strong> Closed<br>
+                                <strong>Emergency Support:</strong> 24/7 Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" class="form-control" required placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" class="form-control" required placeholder="Enter your email address">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" class="form-control" required placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" class="form-control" placeholder="Enter your company name">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="product">Product Interest</label>
+                            <select id="product" class="form-control">
+                                <option value="">Select a product category</option>
+                                <option value="current">Current Transformers</option>
+                                <option value="control">Control Transformers</option>
+                                <option value="power">Power Transformers</option>
+                                <option value="distribution">Distribution Transformers</option>
+                                <option value="custom">Custom Solutions</option>
+                                <option value="technical">Technical Consultation</option>
+                                <option value="quotation">Request for Quotation</option>
+                                <option value="support">After-Sales Support</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" class="form-control" required placeholder="Enter message subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" class="form-control" required placeholder="Please describe your requirements in detail..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 18px;">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <div class="container">
+                    <div class="faq-container">
+                        <h2>Frequently Asked Questions</h2>
+                        
+                        <div class="faq-list">
+                            <!-- FAQ Item 1 -->
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <h4>What is the typical response time for inquiries?</h4>
+                                    <div class="faq-icon">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>We typically respond to all inquiries within 24 hours during business days. For urgent matters, our 24/7 emergency support line (+91 99 8888 7777) ensures immediate assistance. Sales inquiries receive responses within 4-6 business hours, while technical queries may take up to 24 hours for detailed responses from our engineering team.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- FAQ Item 2 -->
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <h4>Do you provide international shipping and support?</h4>
+                                    <div class="faq-icon">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Yes, we provide international shipping to over 30 countries with comprehensive documentation including certificates of origin, quality certificates, and compliance documents. Our international support team assists with customs clearance, installation guidance, and local compliance requirements. We have service partners in major regions for after-sales support and maintenance.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- FAQ Item 3 -->
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <h4>What is your typical lead time for transformer manufacturing?</h4>
+                                    <div class="faq-icon">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Standard products typically have a lead time of 4-6 weeks. Custom solutions require 6-8 weeks depending on complexity. For urgent requirements, we offer expedited manufacturing with a lead time of 2-3 weeks for standard products and 4 weeks for custom designs (subject to feasibility assessment). Bulk orders may require additional time which we communicate during quotation.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- FAQ Item 4 -->
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <h4>What warranty do you offer on your products?</h4>
+                                    <div class="faq-icon">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>We offer a comprehensive warranty of 5 years on all our transformers, covering manufacturing defects and material failures. The warranty includes free repair or replacement of defective components. For custom solutions, warranty terms are specified in the contract. We also provide extended warranty options and annual maintenance contracts for critical installations.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- FAQ Item 5 -->
+                            <div class="faq-item">
+                                <div class="faq-question">
+                                    <h4>Can you provide customized transformer solutions?</h4>
+                                    <div class="faq-icon">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Absolutely! Customization is our specialty. Our engineering team works closely with clients to design transformers meeting specific requirements including unique voltage ratios, special mounting arrangements, specific environmental conditions (explosion-proof, marine-grade, etc.), and compliance with particular industry standards. We provide complete design support from concept to production including 3D modeling and simulation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <div class="container">
+                    <h2>Our Location</h2>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.441676526838!2d73.8567437759277!3d18.46347166969765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2eac85230ba47%3A0xbcd5b193a844a7e4!2sPune%2C%20Maharashtra%2C%20India!5e0!3m2!1sen!2sus!4v1633084800000!5m2!1sen!2sus" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">AMOL</span>
+                            <span class="logo-sub">ELECTRICALS</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">Powering industries with reliable, high-quality electrical solutions since 1965. Trusted by global standards across 30+ countries worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="products.html"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html#current"><i class="fas fa-chevron-right"></i> Current Transformers</a></li>
+                        <li><a href="products.html#control"><i class="fas fa-chevron-right"></i> Control Transformers</a></li>
+                        <li><a href="products.html#power"><i class="fas fa-chevron-right"></i> Power Transformers</a></li>
+                        <li><a href="products.html#distribution"><i class="fas fa-chevron-right"></i> Distribution Transformers</a></li>
+                        <li><a href="products.html#custom"><i class="fas fa-chevron-right"></i> Custom Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Information</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-item-content">
+                                <strong>Headquarters</strong>
+                                <p>Amol Electricals Pvt. Ltd.<br>Pune, Maharashtra, India<br>PIN: 411001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div class="contact-item-content">
+                                <strong>Phone</strong>
+                                <p>+91 20 1234 5678<br>+91 98 7654 3210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-item-content">
+                                <strong>Email</strong>
+                                <p>sales@amolelectricals.com<br>support@amolelectricals.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div class="contact-item-content">
+                                <strong>Business Hours</strong>
+                                <p>Mon-Fri: 9AM-6PM<br>Sat: 9AM-1PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Amol Electricals. All Rights Reserved. | Established 1965 | ISO 9001:2015 Certified</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Quality Policy</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // FAQ Functionality
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const answer = faqItem.querySelector('.faq-answer');
+                const icon = faqItem.querySelector('.faq-icon i');
+                
+                // Toggle active class
+                faqItem.classList.toggle('active');
+                answer.classList.toggle('active');
+                
+                // Rotate icon
+                if (faqItem.classList.contains('active')) {
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    icon.style.transform = 'rotate(0deg)';
+                }
+                
+                // Close other FAQs
+                faqQuestions.forEach(otherQuestion => {
+                    if (otherQuestion !== question) {
+                        const otherFaqItem = otherQuestion.parentElement;
+                        const otherAnswer = otherFaqItem.querySelector('.faq-answer');
+                        const otherIcon = otherFaqItem.querySelector('.faq-icon i');
+                        otherFaqItem.classList.remove('active');
+                        otherAnswer.classList.remove('active');
+                        otherIcon.style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+        });
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                company: document.getElementById('company').value,
+                product: document.getElementById('product').value,
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Validate form
+            if (!formData.name || !formData.email || !formData.phone || !formData.subject || !formData.message) {
+                showNotification('Please fill in all required fields marked with *', 'error');
+                return;
+            }
+            
+            if (!validateEmail(formData.email)) {
+                showNotification('Please enter a valid email address', 'error');
+                return;
+            }
+            
+            // Show loading state
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            submitBtn.disabled = true;
+            
+            // Simulate API call
+            setTimeout(() => {
+                showNotification('Thank you for your message! Our team will contact you within 24 hours.', 'success');
+                contactForm.reset();
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 1500);
+        });
+
+        // Email validation
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        // Notification function
+        function showNotification(message, type) {
+            // Remove existing notifications
+            const existingNotification = document.querySelector('.notification');
+            if (existingNotification) {
+                existingNotification.remove();
+            }
+            
+            // Create notification element
+            const notification = document.createElement('div');
+            notification.className = `notification notification-${type}`;
+            notification.innerHTML = `
+                <div class="notification-content">
+                    <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+                    <span>${message}</span>
+                </div>
+                <button class="notification-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            `;
+            
+            // Add styles if not already added
+            if (!document.getElementById('notification-styles')) {
+                const style = document.createElement('style');
+                style.id = 'notification-styles';
+                style.textContent = `
+                    .notification {
+                        position: fixed;
+                        top: 100px;
+                        right: 20px;
+                        background: ${type === 'success' ? '#10b981' : '#ef4444'};
+                        color: white;
+                        padding: 15px 20px;
+                        border-radius: 10px;
+                        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+                        z-index: 10000;
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        min-width: 300px;
+                        max-width: 400px;
+                        animation: slideIn 0.3s ease;
+                        perspective: 1000px;
+                        transform-style: preserve-3d;
+                    }
+                    
+                    .notification:hover {
+                        transform: perspective(1000px) translateZ(10px);
+                    }
+                    
+                    .notification-content {
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        flex: 1;
+                    }
+                    
+                    .notification-content i {
+                        font-size: 1.2rem;
+                    }
+                    
+                    .notification-close {
+                        background: none;
+                        border: none;
+                        color: white;
+                        cursor: pointer;
+                        font-size: 1rem;
+                        margin-left: 15px;
+                        transition: transform 0.3s ease;
+                    }
+                    
+                    .notification-close:hover {
+                        transform: scale(1.2);
+                    }
+                    
+                    @keyframes slideIn {
+                        from {
+                            transform: translateX(100%) perspective(1000px) rotateY(90deg);
+                            opacity: 0;
+                        }
+                        to {
+                            transform: translateX(0) perspective(1000px) rotateY(0deg);
+                            opacity: 1;
+                        }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+            
+            document.body.appendChild(notification);
+            
+            // Close notification on button click
+            notification.querySelector('.notification-close').addEventListener('click', () => {
+                notification.style.animation = 'slideOut 0.3s ease forwards';
+                setTimeout(() => {
+                    if (notification.parentElement) {
+                        notification.remove();
+                    }
+                }, 300);
+            });
+            
+            // Auto-remove after 5 seconds
+            setTimeout(() => {
+                if (notification.parentElement) {
+                    notification.style.animation = 'slideOut 0.3s ease forwards';
+                    setTimeout(() => {
+                        if (notification.parentElement) {
+                            notification.remove();
+                        }
+                    }, 300);
+                }
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
